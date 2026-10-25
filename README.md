@@ -16,7 +16,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the homepage at `app/[locale]/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Bilingual website
+
+See [English/French setup and maintenance](docs/i18n.md) for localized routes, message dictionaries, SEO configuration, and validation commands.
+
+See the [production audit and launch configuration](docs/production-audit.md) and [.env.example](.env.example) before enabling indexing or quote delivery.
+
+Current deployment requirements and Search Console steps: [SEO launch handoff](docs/seo-launch.md). Run `pnpm run seo:check` against a production preview after `pnpm build` / `pnpm start`.

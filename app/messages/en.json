@@ -1,0 +1,495 @@
+{
+  "Hero": {
+    "imageAlt": "Technicians installing security cameras and network equipment",
+    "montreal": "Serving Montréal",
+    "toronto": "Toronto (GTA)",
+    "title": "Network cabling, fiber & CCTV installation",
+    "description": "New connections, camera installations or an existing network that needs attention. Practical help for homes, offices and commercial spaces.",
+    "quote": "Get a free quote",
+    "aboutLabel": "About CableLink Solutions",
+    "residential": "Residential &",
+    "commercial": "Commercial",
+    "years": "Years of",
+    "experience": "Experience"
+  },
+  "Services": {
+    "structuredTitle": "Structured Cabling",
+    "structuredDescription": "Professional Cat6 and Cat6A network cabling for offices, businesses, and commercial spaces. We install, organize, and terminate cables for reliable connections between your devices, equipment, and network.",
+    "cctvTitle": "CCTV & Security Systems",
+    "cctvDescription": "Indoor and outdoor security camera installation to help you monitor entrances, parking areas, and important spaces. We handle camera placement, cabling, and connections for your surveillance system.",
+    "fiberTitle": "Fiber Optic Installation",
+    "fiberDescription": "Fiber optic cabling, termination, patch panels, and connectivity for high-speed networks. We help connect equipment and network infrastructure across commercial buildings and facilities.",
+    "rackTitle": "Network Rack Installation",
+    "rackDescription": "Installation and organization of network cabinets, switches, patch panels, and cables. We build clean, labeled setups that make your network easier to manage, maintain, and expand.",
+    "accessTitle": "Access Control Systems",
+    "accessDescription": "Installation and wiring for door access systems, card readers, and electronic entry equipment. Help manage who can enter your building, office, or restricted areas",
+    "commercialTitle": "Commercial Technology Installation",
+    "commercialDescription": "Installation and setup of self-service ordering kiosks, digital terminals, and connected commercial equipment. We handle mounting, cabling, and connections for practical, ready-to-use setups.",
+    "learnMore": "Learn more",
+    "eyebrow": "OUR SERVICES",
+    "title": "Everything you need to stay connected",
+    "description": "Professional cabling, security, and connectivity solutions for homes and businesses."
+  },
+  "QuickQuote": {
+    "eyebrow": "QUICK QUOTE REQUEST",
+    "title": "Tell us about your project",
+    "description": "Share the service you need, your project location, and your phone number so CableLink Solutions can follow up with you.",
+    "progress": "Question {current} of 3",
+    "questions": {
+      "service": "What would you like installed?",
+      "location": "Where will the work take place?",
+      "contact": "What number can we reach you at?"
+    },
+    "services": {
+      "cabling": "Network cabling",
+      "cctv": "Security cameras & CCTV",
+      "fiber": "Fiber optic installation",
+      "network": "Network setup & equipment",
+      "other": "Other / Not sure yet"
+    },
+    "city": "Project city",
+    "cityPlaceholder": "e.g. Montréal, Toronto, Mississauga",
+    "postalCode": "Project postal code",
+    "phone": "Phone number",
+    "privacy": "By submitting, you agree that CableLink Solutions may contact you about this request.",
+    "back": "Back",
+    "continue": "Continue",
+    "submit": "Send quote request",
+    "submitting": "Sending your request…",
+    "time": "3 short questions",
+    "success": {
+      "title": "Your request has been sent",
+      "description": "Thank you for contacting CableLink Solutions. Our team will follow up to discuss your project and the next steps."
+    },
+    "errors": {
+      "service": "Select a service, or choose “Other / Not sure yet”.",
+      "location": "Enter the project city and a valid Canadian postal code.",
+      "phone": "Enter a phone number with 10 to 15 digits, including the country code if needed.",
+      "submit": "Your request wasn’t sent. Please try again, or call CableLink Solutions at +1 (905) 965-4088."
+    }
+  },
+  "WhyChooseUs": {
+    "cleanTitle": "Clean, Organized Work",
+    "cleanDescription": "Careful cable routing, labeling, and equipment organization for a neat, manageable installation.",
+    "spaceTitle": "Built Around Your Space",
+    "spaceDescription": "Installations planned around your layout, equipment, and specific project requirements.",
+    "communicationTitle": "Clear Communication",
+    "communicationDescription": "Straightforward discussions about your project, from initial requirements to the next steps.",
+    "eyebrow": "Why CableLink",
+    "title": "Why work with us"
+  },
+  "Showcase": {
+    "image1": "Door access control equipment installation",
+    "image2": "Low-voltage cable installation",
+    "image3": "Security camera installation",
+    "image4": "Structured network cabling installation",
+    "image5": "Network equipment connections",
+    "image6": "Connected commercial equipment installation",
+    "eyebrow": "SELECTED INSTALLATIONS",
+    "title": "A closer look at our work.",
+    "description": "Real installations, completed with attention to detail.",
+    "pause": "Pause slideshow",
+    "resume": "Resume slideshow"
+  },
+  "ServiceAreas": {
+    "montreal": "Montréal",
+    "quebec": "Québec",
+    "primary": "Primary service area",
+    "toronto": "Toronto (GTA)",
+    "ontario": "Ontario",
+    "also": "Also serving",
+    "montrealDescription": "Network cabling, fiber optic, and security installations for residential and commercial spaces.",
+    "torontoDescription": "Professional cabling, networking, and security installations across Toronto and the GTA.",
+    "regions": "Two regions",
+    "regionsDescription": "Montréal & Toronto (GTA)",
+    "residential": "Residential",
+    "residentialDescription": "Homes and living spaces",
+    "commercial": "Commercial",
+    "commercialDescription": "Offices and businesses",
+    "connect": "Let's connect",
+    "connectDescription": "Discuss your installation",
+    "eyebrow": "SERVICE AREAS",
+    "title": "Two Regions One reliable Partner",
+    "description": "Serving Montréal and Toronto (GTA) with network cabling, fiber optic, and security installations. Tell us where your project is located, and we'll discuss the details.",
+    "quote": "Get a free quote",
+    "mapAlt": "Illustrated map of {name}"
+  },
+  "Footer": {
+    "services": "Services",
+    "whyUs": "Why us",
+    "serviceArea": "Service area",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "description": "Professional network cabling, fiber optic, CCTV, and security system installations for residential and commercial properties.",
+    "based": "Based in Montréal. Also serving Toronto (GTA).",
+    "navigation": "Footer navigation",
+    "links": "Quick links",
+    "getInTouch": "Get in touch",
+    "project": "Have a project in mind? Contact us to discuss your requirements.",
+    "serving": "Serving Montréal & Toronto (GTA)",
+    "copyright": "© {year} CableLink Solutions. All rights reserved.",
+    "blog": "Guides",
+    "projects": "Projects",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "accessibility": "Accessibility"
+  },
+  "Contact": {
+    "sending": "Sending request...",
+    "send": "Send quote request",
+    "quote": "Request a quote",
+    "intro": "Share a few details and we'll get in touch.",
+    "website": "Company website",
+    "name": "Full name *",
+    "namePlaceholder": "Your name",
+    "email": "Email address *",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone number (Optional)",
+    "location": "Project location *",
+    "areaPlaceholder": "Select an area",
+    "toronto": "Toronto (GTA)",
+    "otherLocation": "Other location",
+    "service": "Service needed *",
+    "servicePlaceholder": "Select a service",
+    "property": "Property type",
+    "details": "Tell us about your project",
+    "detailsPlaceholder": "Briefly describe what you need installed or the issue you're experiencing...",
+    "privacy": "Privacy Policy",
+    "ariaLabel": "Contact CableLink Solutions",
+    "eyebrow": "GET IN TOUCH",
+    "title": "Let's Talk",
+    "description": "Need cabling, networking, or security installation? Call us directly or share a few details about your project.",
+    "call": "Call us directly",
+    "emailUs": "Send us an email",
+    "serving": "Serving Montréal & Toronto (GTA)",
+    "consent": "By submitting, you agree to be contacted about your inquiry.",
+    "serviceOptions": {
+      "0": "Structured Cabling",
+      "1": "CCTV & Security Cameras",
+      "2": "Fiber Optic Installation",
+      "3": "Network Rack Installation",
+      "4": "Access Control Systems",
+      "5": "Commercial Technology Installation",
+      "6": "Other / Not Sure"
+    },
+    "propertyOptions": {
+      "0": "Residential",
+      "1": "Commercial",
+      "2": "Other"
+    },
+    "invalid": "Please check the required fields and try again.",
+    "unavailable": "The form is temporarily unavailable. Please call us directly.",
+    "sendError": "We couldn't send your request. Please call or email us directly.",
+    "success": "Your request has been submitted successfully. We'll be in touch soon.",
+    "error": "Something went wrong. Please call or email us directly.",
+    "invalidEmail": "Please enter a valid email address.",
+    "rateLimited": "Please wait a few minutes before sending another request, or call us directly."
+  },
+  "Navigation": {
+    "services": "Services",
+    "whyUs": "Why us",
+    "serviceArea": "Service area",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "callNow": "Call Now",
+    "language": "Choose language",
+    "primary": "Primary navigation",
+    "home": "CableLink Solutions — Home",
+    "closeMenu": "Close navigation menu",
+    "openMenu": "Open navigation menu",
+    "mobile": "Mobile navigation",
+    "skipToContent": "Skip to main content",
+    "locations": "Locations",
+    "locationMontreal": "Montréal",
+    "locationToronto": "Toronto",
+    "locationMississauga": "Mississauga",
+    "locationBrampton": "Brampton"
+  },
+  "Home": {
+    "metaTitle": "Network Cabling & Security in Montréal | CableLink Solutions",
+    "metaDescription": "Network cabling, fiber optic, and security installations for homes and businesses in Montréal, Québec. Also serving Toronto and the Greater Toronto Area."
+  },
+  "ServicePages": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "services": "Services",
+    "eyebrow": "Professional Installation Services",
+    "call": "Call Now",
+    "quote": "Request a Quote",
+    "included": "What’s Included",
+    "installations": "Residential & Commercial Installations",
+    "installationDescription": "We plan each installation around your property, equipment, and connectivity needs. Contact us to discuss your project in Montréal or Toronto (GTA).",
+    "faq": "Frequently Asked Questions"
+  },
+  "StructuredCabling": {
+    "title": "Structured Cabling",
+    "description": "Professional Cat5e, Cat6, and Cat6A cabling for reliable voice, data, and network connectivity. Serving residential and commercial properties in Montréal and Toronto (GTA).",
+    "reliableTitle": "Reliable Network Cabling for Your Space",
+    "reliableIntro": "A dependable network starts with properly installed cabling. At CableLink Solutions, we provide structured cabling installations that help homes and businesses stay connected.",
+    "reliableDescription": "Whether you're setting up a new office, upgrading an existing network, or planning a residential project, we help organize your cabling infrastructure for reliable day-to-day connectivity.",
+    "includedTitle": "What's Included",
+    "includedDescription": "Our structured cabling services can be tailored to your space and network requirements.",
+    "cabling": "Cat5e, Cat6 & Cat6A cabling",
+    "cablingDetail": "for network and data connections.",
+    "routing": "Cable routing and termination",
+    "routingDetail": "for organized connectivity.",
+    "panels": "Patch panels and network outlets",
+    "panelsDetail": "for accessible connections.",
+    "testing": "Cable labeling and testing",
+    "testingDetail": "based on your project requirements.",
+    "installationTitle": "Residential & Commercial Installations",
+    "installationIntro": "We support structured cabling projects for homes, offices, retail spaces, and other commercial properties across Montréal and the Greater Toronto Area.",
+    "installationDescription": "From a few network outlets to a more extensive cabling setup, the installation is planned around your property's layout and connectivity needs.",
+    "faqTitle": "Frequently Asked Questions",
+    "catQuestion": "Should I choose Cat6 or Cat6A?",
+    "catAnswer": "Cat6 is a practical choice for many home and office networks. Cat6A supports 10 Gigabit Ethernet over channel distances up to 100 metres when installed to the applicable specifications. The right choice depends on your network requirements, cable runs, and budget.",
+    "upgradeQuestion": "Can you upgrade existing network cabling?",
+    "upgradeAnswer": "Yes. We can review your existing cabling setup and discuss suitable upgrades, additional network outlets, or cable organization based on your needs.",
+    "metaTitle": "Structured Cabling in Montréal & GTA | CableLink Solutions",
+    "metaDescription": "Professional Cat5e, Cat6 and Cat6A structured cabling installation for homes and businesses in Montréal and Toronto (GTA). Network cabling, termination and testing."
+  },
+  "NetworkSetup": {
+    "title": "Network Rack Installation",
+    "description": "Organized network cabinets, switches, patch panels, and cabling for homes and businesses in Montréal and Toronto (GTA).",
+    "metaTitle": "Network Rack Installation | CableLink Solutions",
+    "metaDescription": "Organized network cabinets, switches, patch panels, and cabling for homes and businesses in Montréal and Toronto (GTA).",
+    "heading": "A Network That Is Easier to Manage",
+    "intro": "An organized network rack keeps your equipment and connections accessible. CableLink Solutions installs and organizes cabinets, switches, patch panels, and cabling around your space and network requirements.",
+    "included": {
+      "0": "Network cabinet and rack installation",
+      "1": "Switch and patch panel installation",
+      "2": "Cable routing, organization, and labeling",
+      "3": "Connection checks and room for future expansion"
+    },
+    "question1": "Can you reorganize an existing network rack?",
+    "answer1": "Yes. We can review your current equipment and cabling, then discuss organization and labeling improvements. Any required service interruptions are discussed before the work.",
+    "question2": "Do I need a wall-mounted or floor-standing rack?",
+    "answer2": "The choice depends on your equipment, available space, mounting conditions, and expansion plans. We help assess a suitable setup for your project."
+  },
+  "CctvInstallation": {
+    "title": "CCTV & Security Camera Installation",
+    "description": "Indoor and outdoor security camera installation, cabling, and connections for properties in Montréal and Toronto (GTA).",
+    "metaTitle": "CCTV & Security Camera Installation | CableLink Solutions",
+    "metaDescription": "Indoor and outdoor security camera installation, cabling, and connections for properties in Montréal and Toronto (GTA).",
+    "heading": "Keep an Eye on Important Spaces",
+    "intro": "CableLink Solutions installs security cameras to help you monitor entrances, parking areas, and other important spaces. Camera placement and cable routes are planned around your property and monitoring requirements.",
+    "included": {
+      "0": "Camera placement planning",
+      "1": "Indoor and outdoor camera mounting",
+      "2": "Network and camera cabling",
+      "3": "Recorder connections and system setup"
+    },
+    "question1": "Can cameras be installed outdoors?",
+    "answer1": "Yes, with equipment rated for the installation environment. We discuss camera locations, mounting surfaces, and cable routes before installation.",
+    "question2": "Can you work with existing camera equipment?",
+    "answer2": "We can review your existing cameras, recorder, and network to assess compatibility and discuss installation or upgrade options."
+  },
+  "FiberOptic": {
+    "title": "Fiber Optic Installation",
+    "description": "Fiber optic cabling, termination, patch panels, and connections for commercial networks in Montréal and Toronto (GTA).",
+    "metaTitle": "Fiber Optic Installation | CableLink Solutions",
+    "metaDescription": "Fiber optic cabling, termination, patch panels, and connections for commercial networks in Montréal and Toronto (GTA).",
+    "heading": "Connect Your Network Infrastructure",
+    "intro": "Fiber optic connections support high-speed communication between network equipment. CableLink Solutions helps connect commercial buildings and facilities with cabling planned around the distance, equipment, and requirements of each project.",
+    "included": {
+      "0": "Fiber optic cable installation and routing",
+      "1": "Fiber termination and connections",
+      "2": "Fiber patch panels and cable organization",
+      "3": "Connection checks based on project requirements"
+    },
+    "question1": "Which type of fiber does my project need?",
+    "answer1": "The choice between single-mode and multimode fiber depends on the connection distance, network equipment, and performance requirements. We discuss these details before planning the installation.",
+    "question2": "Can fiber connect different areas of a building?",
+    "answer2": "Yes. Fiber can connect network equipment across a building or facility, subject to suitable pathways and compatible equipment. We review the site and project requirements first."
+  },
+  "AccessControl": {
+    "title": "Access Control Systems",
+    "description": "Installation and wiring for door access systems, card readers, and electronic entry equipment in Montréal and Toronto (GTA).",
+    "metaTitle": "Access Control Systems | CableLink Solutions",
+    "metaDescription": "Installation and wiring for door access systems, card readers, and electronic entry equipment in Montréal and Toronto (GTA).",
+    "heading": "Manage Access to Your Spaces",
+    "intro": "CableLink Solutions installs and wires access control equipment for building entrances, offices, and restricted areas. We plan the installation around your doors, equipment, and access requirements.",
+    "included": {
+      "0": "Door access equipment installation",
+      "1": "Card reader mounting and wiring",
+      "2": "Low-voltage cable routing and connections",
+      "3": "Equipment setup and operation checks"
+    },
+    "question1": "Can you install card readers for existing doors?",
+    "answer1": "We can assess the doors, existing hardware, and cable routes to discuss compatible equipment and installation requirements.",
+    "question2": "Can you extend an existing access control system?",
+    "answer2": "We can review your current system and assess whether additional doors or readers can be supported by the existing equipment."
+  },
+  "DeviceInstallation": {
+    "title": "Commercial Technology Installation",
+    "description": "Installation and setup of self-service ordering kiosks, digital terminals, and connected equipment in Montréal and Toronto (GTA).",
+    "metaTitle": "Commercial Technology Installation | CableLink Solutions",
+    "metaDescription": "Installation and setup of self-service ordering kiosks, digital terminals, and connected equipment in Montréal and Toronto (GTA).",
+    "heading": "Get Your Commercial Equipment Connected",
+    "intro": "CableLink Solutions installs self-service ordering kiosks, digital terminals, and connected commercial equipment. We handle mounting, cabling, and connections for practical setups suited to your business space.",
+    "included": {
+      "0": "Equipment placement and mounting",
+      "1": "Network and low-voltage cabling",
+      "2": "Device connections and initial setup",
+      "3": "Connectivity and operation checks"
+    },
+    "question1": "What types of equipment do you install?",
+    "answer1": "We work with self-service ordering kiosks, digital terminals, and connected commercial devices. Share the equipment details so we can confirm the installation scope and compatibility.",
+    "question2": "Can you install equipment in an operating business?",
+    "answer2": "We discuss access, equipment placement, and any expected interruptions with you before planning the installation around your business requirements."
+  },
+  "FAQs": {
+    "eyebrow": "FAQs",
+    "title": "Common questions before you call",
+    "description": "Not sure what you need? Call us or share your project details, and we can start with the basics.",
+    "properties": {
+      "question": "Do you work on both homes and commercial spaces?",
+      "answer": "Yes. We work on homes, offices, retail spaces, and other commercial properties. Each installation is planned around the space, equipment, and project requirements."
+    },
+    "projects": {
+      "question": "What types of projects can I contact you about?",
+      "answer": "Contact us about structured cabling, fiber optic connections, security cameras, network racks, access control, or connected commercial equipment. If you are unsure which service you need, describe the problem or the result you want."
+    },
+    "existing": {
+      "question": "Can you work with an existing cabling or network setup?",
+      "answer": "Yes. We can review your current setup and discuss suitable upgrades, additional connections, troubleshooting, or cable organization. The work depends on the condition and compatibility of the existing equipment."
+    },
+    "details": {
+      "question": "What should I share about my project?",
+      "answer": "Tell us your city, the type of property, and what you need installed or improved. Details about existing equipment, the number of connections or devices, and your preferred timing help us understand the scope."
+    },
+    "quote": {
+      "question": "How do I get a quote?",
+      "answer": "Call +1 (905) 965-4088, email info@cablelinksolutions.ca, or use the quote form above. We will discuss your requirements and whether more information or a site visit is needed before confirming the scope and pricing."
+    },
+    "areas": {
+      "question": "What areas do you serve?",
+      "answer": "We serve Montréal and Toronto (GTA). Share your project location when you contact us so we can discuss availability and installation details."
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "This page is unavailable. Return to the homepage to explore our services or contact us.",
+    "home": "Back to home"
+  },
+  "Locations": {
+    "eyebrow": "SERVICE LOCATIONS",
+    "home": "Home",
+    "servicesTitle": "Installation services for your property",
+    "servicesDescription": "Explore the work we do, then tell us which systems and spaces your project involves.",
+    "planningTitle": "Plan your installation",
+    "processTitle": "From project details to installation",
+    "processDescription": "Share your address, property type, equipment, and the work you need. We discuss the scope, access requirements, and any existing systems before preparing a quote. Installation timing and any interruptions are agreed as part of that discussion.",
+    "faqTitle": "Questions about service in {city}",
+    "quoteTitle": "Tell us about your project in {city}",
+    "quoteDescription": "Include the project address, the services you need, and any existing plans or equipment. We can discuss the installation requirements and next steps.",
+    "quote": "Request a quote",
+    "call": "Call CableLink",
+    "otherLocations": "Other locations we serve",
+    "coverage": "Our service area includes Montréal and Toronto (GTA), including Mississauga.",
+    "viewService": "Explore this service",
+    "montreal": {
+      "city": "Montréal",
+      "region": "Québec · Primary service area",
+      "metaTitle": "Network Cabling & Security Installation in Montréal | CableLink Solutions",
+      "metaDescription": "CableLink Solutions serves Montréal homes and businesses with network cabling, fiber optics, CCTV, access control, and network equipment installation.",
+      "title": "Network cabling and security installation in Montréal",
+      "intro": "CableLink Solutions is based in Montréal and serves residential and commercial properties with network cabling, fiber optic connections, security cameras, access control, and connected equipment installation.",
+      "context": "Whether you are adding network outlets at home, fitting out an office, or updating the connections in a commercial space, the installation starts with how the property is used. We discuss equipment locations, cable routes, and access to existing infrastructure so the work fits your space.",
+      "planning": [
+        {
+          "title": "Work within the existing building",
+          "text": "For an occupied home, office, or shared building, tell us where cables can run and whether access to utility rooms or common areas requires coordination. Photos or floor plans help us understand the work before installation."
+        },
+        {
+          "title": "Coordinate network and security systems",
+          "text": "A camera, door reader, wireless access point, or workstation may need both a cable route and a suitable equipment connection. Planning these together helps establish the outlets, mounting points, and cabinet space your project needs."
+        },
+        {
+          "title": "Prepare for changes to your space",
+          "text": "For a move, renovation, or additional workstations, identify which connections should remain and where new ones are needed. We can discuss additions to existing cabling and the organization of your network equipment."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you work on residential projects in Montréal?",
+          "answer": "Yes. We serve homes as well as offices and commercial properties. Describe the rooms, devices, and connections involved so we can discuss a suitable installation scope."
+        },
+        {
+          "question": "Can you work with existing cabling in a Montréal property?",
+          "answer": "We can review the existing cabling and discuss additions, changes, or replacement where appropriate. Access, cable condition, and equipment requirements affect what can be reused."
+        }
+      ]
+    },
+    "toronto": {
+      "city": "Toronto",
+      "region": "Ontario · Toronto and the GTA",
+      "metaTitle": "Network Cabling & CCTV Installation in Toronto | CableLink Solutions",
+      "metaDescription": "Network cabling, CCTV, fiber optics, access control, and network rack installation for Toronto properties. Discuss your project with CableLink Solutions.",
+      "title": "Network cabling and CCTV installation in Toronto",
+      "intro": "CableLink Solutions serves Toronto as part of its Greater Toronto Area coverage. We install network cabling, fiber optic connections, security cameras, access control, and network equipment for homes and businesses.",
+      "context": "A Toronto project may involve setting up a new office, connecting a retail space, or improving a home network. Tell us where devices will be used and which connections already exist. This helps define the cable runs, mounting work, and equipment organization required.",
+      "planning": [
+        {
+          "title": "Plan an office move or fit-out",
+          "text": "Identify workstations, meeting rooms, wireless access points, and the network cabinet location before cabling starts. Floor plans and an equipment list help us discuss outlet positions and the connections your team needs."
+        },
+        {
+          "title": "Coordinate access in shared properties",
+          "text": "If the project is in a shared building, confirm access to equipment rooms, approved work areas, and any installation hours with the property manager. Share those requirements when requesting a quote."
+        },
+        {
+          "title": "Connect cameras and commercial equipment",
+          "text": "For entrances, sales areas, or connected terminals, consider the device position and its connection back to the network. We discuss mounting, cabling, and compatibility with the equipment you intend to use."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does CableLink Solutions serve Toronto businesses?",
+          "answer": "Yes. Toronto is within our service coverage. We work on commercial and residential installations; share the address and project details so scope, site access, and scheduling can be discussed."
+        },
+        {
+          "question": "Can cabling be planned around an occupied Toronto office?",
+          "answer": "Tell us your operating hours and which systems need to remain available. We discuss access and any necessary interruption before agreeing on the installation arrangements."
+        }
+      ]
+    },
+    "mississauga": {
+      "city": "Mississauga",
+      "region": "Ontario · Greater Toronto Area",
+      "metaTitle": "Network & Security Installation in Mississauga | CableLink Solutions",
+      "metaDescription": "CableLink Solutions serves Mississauga with structured cabling, network racks, CCTV, fiber optics, and access control for residential and commercial projects.",
+      "title": "Network and security installation in Mississauga",
+      "intro": "Mississauga is part of CableLink Solutions’ Greater Toronto Area service coverage. We help residential and commercial customers with structured cabling, network racks, fiber optic connections, cameras, and access control installation.",
+      "context": "Whether the work involves a home office, a shop, or a larger commercial property, a clear equipment and connection plan makes the scope easier to define. Share the areas that need service and any existing network or security equipment when you contact us.",
+      "planning": [
+        {
+          "title": "Connect different areas of a property",
+          "text": "List the rooms, work areas, or separate sections that need network access. Cable distance, routing, and equipment requirements help determine whether copper cabling or a fiber connection is appropriate for the project."
+        },
+        {
+          "title": "Organize the network cabinet",
+          "text": "When adding connections or replacing equipment, review the space available for switches, patch panels, and cable management. We can discuss installation and labeling so connections are easier to identify."
+        },
+        {
+          "title": "Plan entrances and connected devices",
+          "text": "For cameras, door access equipment, or commercial terminals, identify mounting locations and how the devices connect to existing systems. Include the equipment model and any site restrictions in your inquiry."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Mississauga included in your GTA service area?",
+          "answer": "Yes. We serve projects in Mississauga as part of our Greater Toronto Area coverage. Provide the project address and a description of the work to discuss requirements and availability."
+        },
+        {
+          "question": "Can one Mississauga project include cabling and security equipment?",
+          "answer": "Yes. Tell us which systems are involved so we can discuss the network connections, mounting, and wiring together. The final scope depends on the property and equipment requirements."
+        }
+      ]
+    },
+    "cityLinks": "Explore our service locations"
+  },
+  "SEO": {
+    "imageAlt": "CableLink Solutions — network cabling, fiber optics and security installation in Montréal, Toronto and Mississauga"
+  }
+}

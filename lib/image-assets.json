@@ -1,0 +1,68 @@
+{
+  "/assets/site/services/access-device.jpg": {
+    "src": "/assets/optimized/access-device-1600.webp",
+    "srcSet": "/assets/optimized/access-device-320.webp 320w, /assets/optimized/access-device-640.webp 640w, /assets/optimized/access-device-960.webp 960w, /assets/optimized/access-device-1600.webp 1600w",
+    "width": 3514,
+    "height": 3901
+  },
+  "/assets/site/services/cctv.jpg": {
+    "src": "/assets/optimized/cctv-1600.webp",
+    "srcSet": "/assets/optimized/cctv-320.webp 320w, /assets/optimized/cctv-640.webp 640w, /assets/optimized/cctv-960.webp 960w, /assets/optimized/cctv-1600.webp 1600w",
+    "width": 3534,
+    "height": 5312
+  },
+  "/assets/site/services/device-setup.jpeg": {
+    "src": "/assets/optimized/device-setup-1075.webp",
+    "srcSet": "/assets/optimized/device-setup-320.webp 320w, /assets/optimized/device-setup-640.webp 640w, /assets/optimized/device-setup-960.webp 960w, /assets/optimized/device-setup-1075.webp 1075w",
+    "width": 1075,
+    "height": 1377
+  },
+  "/assets/site/services/device.jpg": {
+    "src": "/assets/optimized/device-1022.webp",
+    "srcSet": "/assets/optimized/device-320.webp 320w, /assets/optimized/device-640.webp 640w, /assets/optimized/device-960.webp 960w, /assets/optimized/device-1022.webp 1022w",
+    "width": 1022,
+    "height": 896
+  },
+  "/assets/site/services/fiber-optic.jpg": {
+    "src": "/assets/optimized/fiber-optic-1600.webp",
+    "srcSet": "/assets/optimized/fiber-optic-320.webp 320w, /assets/optimized/fiber-optic-640.webp 640w, /assets/optimized/fiber-optic-960.webp 960w, /assets/optimized/fiber-optic-1600.webp 1600w",
+    "width": 3872,
+    "height": 2592
+  },
+  "/assets/site/services/low-voltage.jpg": {
+    "src": "/assets/optimized/low-voltage-1600.webp",
+    "srcSet": "/assets/optimized/low-voltage-320.webp 320w, /assets/optimized/low-voltage-640.webp 640w, /assets/optimized/low-voltage-960.webp 960w, /assets/optimized/low-voltage-1600.webp 1600w",
+    "width": 3849,
+    "height": 4811
+  },
+  "/assets/site/services/network-rack.jpg": {
+    "src": "/assets/optimized/network-rack-1200.webp",
+    "srcSet": "/assets/optimized/network-rack-320.webp 320w, /assets/optimized/network-rack-640.webp 640w, /assets/optimized/network-rack-960.webp 960w, /assets/optimized/network-rack-1200.webp 1200w",
+    "width": 1200,
+    "height": 1600
+  },
+  "/assets/site/services/network.jpg": {
+    "src": "/assets/optimized/network-1600.webp",
+    "srcSet": "/assets/optimized/network-320.webp 320w, /assets/optimized/network-640.webp 640w, /assets/optimized/network-960.webp 960w, /assets/optimized/network-1600.webp 1600w",
+    "width": 8478,
+    "height": 5652
+  },
+  "/assets/site/services/structured-cabling.jpg": {
+    "src": "/assets/optimized/structured-cabling-1600.webp",
+    "srcSet": "/assets/optimized/structured-cabling-320.webp 320w, /assets/optimized/structured-cabling-640.webp 640w, /assets/optimized/structured-cabling-960.webp 960w, /assets/optimized/structured-cabling-1600.webp 1600w",
+    "width": 3945,
+    "height": 5917
+  },
+  "/assets/location/gta-two.png": {
+    "src": "/assets/optimized/gta-two-740.webp",
+    "srcSet": "/assets/optimized/gta-two-320.webp 320w, /assets/optimized/gta-two-640.webp 640w, /assets/optimized/gta-two-740.webp 740w",
+    "width": 740,
+    "height": 965
+  },
+  "/assets/location/montreal-two.png": {
+    "src": "/assets/optimized/montreal-two-740.webp",
+    "srcSet": "/assets/optimized/montreal-two-320.webp 320w, /assets/optimized/montreal-two-640.webp 640w, /assets/optimized/montreal-two-740.webp 740w",
+    "width": 740,
+    "height": 965
+  }
+}
