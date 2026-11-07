@@ -56,12 +56,6 @@ export function HeroSection() {
                 <span className="text-xs font-medium whitespace-nowrap sm:text-sm">
                   {t("montreal")}
                 </span>
-
-                <span aria-hidden="true" className="h-3 w-px bg-neutral-200" />
-
-                <span className="text-xs whitespace-nowrap text-neutral-500 sm:text-sm">
-                  {t("toronto")}
-                </span>
               </div>
             </div>
 
