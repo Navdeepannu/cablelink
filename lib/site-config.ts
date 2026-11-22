@@ -3,7 +3,7 @@ export const business = {
   name: "CableLink Solutions",
   telephone: "+19059654088",
   email: "info@cablelinksolutions.ca",
-  areas: ["Montréal, Québec", "Toronto and the Greater Toronto Area, Ontario"],
+  areas: ["Montréal, Québec"],
 } as const;
 
 export function getSiteOrigin(

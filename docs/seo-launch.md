@@ -1,3 +1,5 @@
+> Current scope: see [Montréal-only cleanup](montreal-only-cleanup.md). Its route retirement, French guide and policy changes supersede historical migration details below.
+
 # SEO deployment handoff — October 25, 2026
 
 Production origin: **https://www.cablelinksolutions.ca**. The site is prepared locally; it has not been deployed or submitted to Google during this work.
@@ -13,7 +15,7 @@ Production origin: **https://www.cablelinksolutions.ca**. The site is prepared l
 - `app/llms.txt/route.ts` provides a plain-text `/llms.txt` resource with business context, services, locations, guides, and contact/policy links. This is the useful public endpoint, rather than a React `llms.tsx` page. It complements the site; it is not a ranking guarantee or an access-control policy.
 - Organization/Service JSON-LD uses verified coverage/contact details. Preserved articles have BlogPosting data using their original publication dates and images. No addresses, reviews, ratings, or performance claims were invented.
 
-## Published content preserved
+## Historical migration record (superseded for geography and policies)
 
 The live sitemap was inspected before migration. All 36 URLs from that sitemap are retained or permanently redirected to an equivalent. The two newer Montréal language pages bring the total content inventory to 38.
 

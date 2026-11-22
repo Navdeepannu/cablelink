@@ -9,7 +9,7 @@ test("published content snapshots retain unique routes and safe, single-heading 
       "utf8",
     ),
   ) as { locale: string; path: string; file: string }[];
-  assert.equal(pages.length, 18);
+  assert.equal(pages.length, 16);
   const keys = new Set();
   for (const page of pages) {
     const key = `${page.locale}:${page.path}`;

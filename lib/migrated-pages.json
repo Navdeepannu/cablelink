@@ -1,11 +1,6 @@
 [
   {
     "locale": "en",
-    "path": "/accessibility",
-    "file": "en__accessibility.json"
-  },
-  {
-    "locale": "en",
     "path": "/blog",
     "file": "en__blog.json"
   },
@@ -41,28 +36,8 @@
   },
   {
     "locale": "en",
-    "path": "/privacy",
-    "file": "en__privacy.json"
-  },
-  {
-    "locale": "en",
     "path": "/projects",
     "file": "en__projects.json"
-  },
-  {
-    "locale": "en",
-    "path": "/service-areas/brampton",
-    "file": "en__service-areas__brampton.json"
-  },
-  {
-    "locale": "en",
-    "path": "/terms",
-    "file": "en__terms.json"
-  },
-  {
-    "locale": "fr",
-    "path": "/accessibility",
-    "file": "fr__accessibility.json"
   },
   {
     "locale": "fr",
@@ -71,22 +46,37 @@
   },
   {
     "locale": "fr",
-    "path": "/privacy",
-    "file": "fr__privacy.json"
-  },
-  {
-    "locale": "fr",
     "path": "/projects",
     "file": "fr__projects.json"
   },
   {
     "locale": "fr",
-    "path": "/service-areas/brampton",
-    "file": "fr__service-areas__brampton.json"
+    "path": "/blog/network-setup",
+    "file": "fr__blog__network-setup.json"
   },
   {
     "locale": "fr",
-    "path": "/terms",
-    "file": "fr__terms.json"
+    "path": "/blog/network-repair",
+    "file": "fr__blog__network-repair.json"
+  },
+  {
+    "locale": "fr",
+    "path": "/blog/low-voltage-wiring",
+    "file": "fr__blog__low-voltage-wiring.json"
+  },
+  {
+    "locale": "fr",
+    "path": "/blog/fiber-optic-cabling",
+    "file": "fr__blog__fiber-optic-cabling.json"
+  },
+  {
+    "locale": "fr",
+    "path": "/blog/cctv-security",
+    "file": "fr__blog__cctv-security.json"
+  },
+  {
+    "locale": "fr",
+    "path": "/blog/structured-cabling",
+    "file": "fr__blog__structured-cabling.json"
   }
 ]

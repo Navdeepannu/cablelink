@@ -12,7 +12,7 @@ const schema = z.object({
   name: z.string().trim().min(1).max(100),
   email: z.string().trim().max(254).pipe(z.email()),
   phone: z.string().trim().max(30),
-  city: z.enum(["Montréal", "Toronto (GTA)", "Other"]),
+  city: z.literal("Montréal"),
   service: z.enum(quoteServices),
   propertyType: z.enum(propertyTypes).optional(),
   details: z.string().trim().max(2000),

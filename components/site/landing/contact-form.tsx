@@ -48,7 +48,7 @@ const emptyValues = {
   name: "",
   email: "",
   phone: "",
-  city: "",
+  city: "Montréal",
   service: "",
   propertyType: "",
   details: "",
@@ -130,6 +130,15 @@ function QuoteForm() {
         </h3>
 
         <p className="text-muted-foreground text-sm">{t("intro")} </p>
+        <p className="text-muted-foreground text-xs leading-5">
+          {t.rich("privacySummary", {
+            privacy: (chunks) => (
+              <Link href="/privacy" className="underline underline-offset-4">
+                {chunks}
+              </Link>
+            ),
+          })}
+        </p>
       </div>
 
       <form
@@ -247,40 +256,17 @@ function QuoteForm() {
             <Field>
               <FieldLabel htmlFor="quote-city">{t("location")} </FieldLabel>
 
-              <Select
+              <Input
+                id="quote-city"
                 name="city"
-                required
-                value={values.city || null}
-                onValueChange={(value) => update("city", value)}
-                items={[
-                  { value: "Montréal", label: "Montréal" },
-                  { value: "Toronto (GTA)", label: t("toronto") },
-                  { value: "Other", label: t("otherLocation") },
-                ]}
-              >
-                <SelectTrigger
-                  id="quote-city"
-                  aria-invalid={!!fieldErrors?.city}
-                  aria-describedby={
-                    fieldErrors?.city ? "quote-city-error" : undefined
-                  }
-                  className="h-auto! min-h-11 w-full bg-white py-2 **:data-[slot=select-value]:line-clamp-none **:data-[slot=select-value]:whitespace-normal"
-                >
-                  <SelectValue placeholder={t("areaPlaceholder")} />
-                </SelectTrigger>
-
-                <SelectContent className="p-1.5">
-                  <SelectGroup>
-                    <SelectItem value="Montréal">Montréal</SelectItem>
-
-                    <SelectItem value="Toronto (GTA)">
-                      {t("toronto")}
-                    </SelectItem>
-
-                    <SelectItem value="Other">{t("otherLocation")} </SelectItem>
-                  </SelectGroup>
-                </SelectContent>
-              </Select>
+                value="Montréal"
+                readOnly
+                aria-invalid={!!fieldErrors?.city}
+                aria-describedby={
+                  fieldErrors?.city ? "quote-city-error" : undefined
+                }
+                className="min-h-11 bg-white"
+              />
               {error("city")}
             </Field>
 
@@ -401,7 +387,13 @@ function QuoteForm() {
           </div>
         )}
         <p className="text-muted-foreground text-start text-xs leading-5">
-          {t("consent")}
+          {t.rich("consent", {
+            privacy: (chunks) => (
+              <Link href="/privacy" className="underline underline-offset-4">
+                {chunks}
+              </Link>
+            ),
+          })}
         </p>
       </form>
     </div>

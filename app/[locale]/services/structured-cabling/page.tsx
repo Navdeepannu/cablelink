@@ -4,6 +4,7 @@ import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/app/i18n/routing";
 import { pageMetadata } from "@/app/i18n/metadata";
+import { ServicePlanningContent } from "../service-planning-content";
 import { ServicePageTemplate } from "../service-page-template";
 
 export async function generateMetadata() {
@@ -20,6 +21,7 @@ export default async function StructuredCablingPage() {
   const t = await getTranslations("StructuredCabling");
   return (
     <ServicePageTemplate
+      namespace="StructuredCabling"
       title={t("title")}
       description={t("description")}
       image="/assets/site/services/structured-cabling.jpg"
@@ -61,6 +63,7 @@ export default async function StructuredCablingPage() {
         <p>{t("installationDescription")} </p>
       </section>
 
+      <ServicePlanningContent namespace="StructuredCabling" />
       <section id="faqs" className="scroll-mt-24">
         <h2>{t("faqTitle")} </h2>
 
@@ -71,6 +74,8 @@ export default async function StructuredCablingPage() {
         <h3>{t("upgradeQuestion")} </h3>
 
         <p>{t("upgradeAnswer")} </p>
+        <h3>{t("question3")}</h3>
+        <p>{t("answer3")}</p>
       </section>
     </ServicePageTemplate>
   );

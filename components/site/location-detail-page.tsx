@@ -14,7 +14,7 @@ import { SectionHeader } from "@/components/site/section-header";
 import { StructuredData } from "@/components/site/structured-data";
 import { Button, buttonVariants } from "@/components/ui/button";
 
-type City = Exclude<(typeof siteLocations)[number]["slug"], "brampton">;
+type City = (typeof siteLocations)[number]["slug"];
 
 export async function locationMetadata(city: City) {
   const location = findLocation(city);
@@ -192,30 +192,6 @@ export async function LocationDetailPage({ city }: { city: City }) {
               </Link>
             </aside>
           </div>
-          <nav
-            aria-label={common("otherLocations")}
-            className="border-border mt-16 flex flex-col gap-5 border-t pt-10"
-          >
-            <h2 className="text-xl font-medium">{common("otherLocations")}</h2>
-            <p className="text-muted-foreground text-sm">
-              {common("coverage")}
-            </p>
-            <ul className="flex flex-wrap gap-x-8 gap-y-2">
-              {siteLocations
-                .filter(({ slug }) => slug !== location.slug)
-                .map((other) => (
-                  <li key={other.slug}>
-                    <Link
-                      href={other.href}
-                      className="text-brand inline-flex min-h-11 items-center gap-2 font-medium underline-offset-4 hover:underline"
-                    >
-                      {other.name}
-                      <ArrowUpRight aria-hidden="true" className="size-4" />
-                    </Link>
-                  </li>
-                ))}
-            </ul>
-          </nav>
         </Container>
       </section>
     </main>

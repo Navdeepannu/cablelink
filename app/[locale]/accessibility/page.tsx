@@ -1,10 +1,7 @@
-import {
-  MigratedPage,
-  migratedMetadata,
-} from "@/components/site/migrated-page";
+import { PolicyPage, policyMetadata } from "@/components/site/policy-page";
 export function generateMetadata() {
-  return migratedMetadata("/accessibility");
+  return policyMetadata("accessibility");
 }
 export default function Page() {
-  return <MigratedPage pathname="/accessibility" />;
+  return <PolicyPage kind="accessibility" />;
 }

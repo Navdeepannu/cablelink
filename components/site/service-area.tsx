@@ -1,3 +1,4 @@
+import { Link } from "@/app/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { imageAsset } from "@/lib/image-assets";
 import { Building2, MapPin, Phone, House } from "lucide-react";
@@ -162,7 +163,6 @@ function ServiceHighlights() {
 
 export function ServiceArea() {
   const t = useTranslations("ServiceAreas");
-  const cities = useTranslations("Locations");
   const locations = [
     {
       name: t("montreal"),
@@ -171,14 +171,6 @@ export function ServiceArea() {
       image: "/assets/location/montreal-two.png",
       accent: "#2563eb",
       description: t("montrealDescription"),
-    },
-    {
-      name: t("toronto"),
-      province: t("ontario"),
-      label: t("also"),
-      image: "/assets/location/gta-two.png",
-      accent: "#0f766e",
-      description: t("torontoDescription"),
     },
   ] as const;
   return (
@@ -212,25 +204,22 @@ export function ServiceArea() {
                   accent={locations[0].accent}
                 />
               </div>
-
-              <div className="mt-8 lg:mt-9">
-                <LocationInfo location={locations[0]} />
-              </div>
             </div>
 
-            {/* Toronto */}
             <div className="min-w-0">
-              <div className="lg:pl-8">
-                <LocationMap
-                  image={locations[1].image}
-                  name={locations[1].name}
-                  accent={locations[1].accent}
-                />
-              </div>
-
-              <div className="mt-8 lg:mt-9">
-                <LocationInfo location={locations[1]} align="right" />
-              </div>
+              <LocationInfo location={locations[0]} />
+              <p className="text-muted-foreground mt-5 max-w-xl text-lg leading-8">
+                {t("montrealDescription")}
+              </p>
+              <p className="text-muted-foreground mt-4 max-w-xl leading-7">
+                {t("description")}
+              </p>
+              <Link
+                href="/service-areas/montreal"
+                className="text-brand mt-6 inline-flex min-h-11 items-center font-medium underline-offset-4 hover:underline"
+              >
+                {t("learnMore")}
+              </Link>
             </div>
           </div>
         </div>

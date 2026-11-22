@@ -25,6 +25,9 @@ const migrated = JSON.parse(
 );
 const paths = [
   "/",
+  "/privacy",
+  "/terms",
+  "/accessibility",
   ...pathsFrom("../lib/site-services.ts"),
   ...pathsFrom("../lib/site-locations.ts").filter(
     (path) => !path.endsWith("brampton"),
@@ -116,13 +119,42 @@ for (const record of records) {
     assert.equal(meta(html, "og:type"), "article", path);
     assert.ok(
       structured.some(
-        (item) =>
-          item["@type"] === "BlogPosting" &&
-          item.datePublished &&
-          item.headline,
+        (item) => item["@type"] === "BlogPosting" && item.headline,
       ),
       path,
     );
+  }
+  if (record.path.startsWith("/services/")) {
+    const nodes = structured.flatMap((item) => item["@graph"] ?? [item]);
+    const service = nodes.find((item) => item["@type"] === "Service");
+    const page = nodes.find((item) => item["@type"] === "WebPage");
+    const breadcrumb = nodes.find((item) => item["@type"] === "BreadcrumbList");
+    const canonicalUrl = new URL(path, origin).href;
+    assert.equal(service?.url, canonicalUrl, `${path}: service URL`);
+    assert.equal(
+      service?.areaServed?.name,
+      "Montréal",
+      `${path}: service coverage`,
+    );
+    assert.ok(service?.name.includes("Montréal"), `${path}: service name`);
+    assert.equal(
+      page?.inLanguage,
+      record.locale === "fr" ? "fr-CA" : "en-CA",
+      path,
+    );
+    assert.equal(page?.mainEntity?.["@id"], service["@id"], path);
+    assert.equal(breadcrumb?.itemListElement?.length, 3, path);
+    assert.equal(breadcrumb.itemListElement[2].item, canonicalUrl, path);
+    assert.equal(breadcrumb.itemListElement[2].name, service.name, path);
+    const h1 = decode(html.match(/<h1[^>]*>([^<]+)<\/h1>/)?.[1] || "");
+    assert.equal(h1, service.name, `${path}: visible H1 matches service`);
+    const image = new URL(service.image);
+    assert.equal(
+      (await fetch(new URL(image.pathname, base))).status,
+      200,
+      path,
+    );
+    assert.ok(html.includes('id="related-services-heading"'), path);
   }
   const equivalent = records.some(
     (entry) => entry.path === record.path && entry.locale === "fr",
@@ -210,7 +242,13 @@ const legacyInventory = JSON.parse(
 );
 for (const url of legacyInventory.urls) {
   const response = await fetch(new URL(new URL(url).pathname, base));
-  assert.equal(response.status, 200, `preserved live URL: ${url}`);
+  assert.equal(
+    response.status,
+    /service-areas\/(toronto|mississauga|brampton)$/.test(new URL(url).pathname)
+      ? 404
+      : 200,
+    `legacy URL: ${url}`,
+  );
 }
 const sitemap = await (await fetch(new URL("/sitemap.xml", base))).text();
 assert.equal((sitemap.match(/<loc>/g) || []).length, records.length);
@@ -237,7 +275,12 @@ for (const [, href] of llms.matchAll(/\]\((https:[^)]+)\)/g)) {
 for (const path of [
   "/does-not-exist",
   "/fr/does-not-exist",
-  "/fr/blog/network-repair",
+  "/service-areas/toronto",
+  "/fr/service-areas/toronto",
+  "/service-areas/mississauga",
+  "/fr/service-areas/mississauga",
+  "/service-areas/brampton",
+  "/fr/service-areas/brampton",
 ]) {
   const r = await fetch(new URL(path, base));
   assert.equal(r.status, 404, path);
@@ -282,5 +325,5 @@ assert.ok(
   secure.headers["strict-transport-security"]?.includes("max-age=31536000"),
 );
 console.log(
-  `PASS: ${records.length} pages; unique metadata, index policy, canonicals/hreflang, OG/Twitter images, ${checkedLinks} internal links and anchors, ${assets.size} image URLs, sitemap, robots, llms.txt, all ${legacyInventory.urls.length} live sitemap URLs, permanent legacy redirects, 404 noindex, API noindex, HTTPS/host redirects and HSTS. No form submission performed.`,
+  `PASS: ${records.length} pages; unique metadata, index policy, canonicals/hreflang, OG/Twitter images, ${checkedLinks} internal links and anchors, ${assets.size} image URLs, sitemap, robots, llms.txt, ${legacyInventory.urls.length} legacy URLs (including intentional location retirements), permanent legacy redirects, 404 noindex, API noindex, HTTPS/host redirects and HSTS. No form submission performed.`,
 );

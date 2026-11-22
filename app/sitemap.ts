@@ -1,3 +1,4 @@
+import { legalPaths } from "@/lib/legal-routes";
 import { migratedPages } from "@/lib/migrated-pages";
 import type { MetadataRoute } from "next";
 import { getSiteOrigin } from "@/lib/site-config";
@@ -12,10 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries = [
     ...[
       "/",
+      ...legalPaths,
       ...siteServices.map((service) => service.href),
-      ...siteLocations
-        .filter((location) => location.slug !== "brampton")
-        .map((location) => location.href),
+      ...siteLocations.map((location) => location.href),
     ].flatMap((path) => routing.locales.map((locale) => ({ path, locale }))),
     ...migratedPages.map(({ path, locale }) => ({ path, locale })),
   ];

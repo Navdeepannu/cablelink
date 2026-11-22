@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Link } from "@/app/i18n/navigation";
 import { Container } from "../container";
 
 const services = ["cabling", "cctv", "fiber", "network", "other"] as const;
@@ -29,7 +30,7 @@ export function QuickQuote() {
   const [step, setStep] = useState<Step>(0);
   const [lead, setLead] = useState<Lead>({
     service: "",
-    city: "",
+    city: "Montréal",
     postalCode: "",
     phone: "",
   });
@@ -64,7 +65,7 @@ export function QuickQuote() {
 
     if (step === 1) {
       if (
-        lead.city.trim().length < 2 ||
+        lead.city !== "Montréal" ||
         !postalCodePattern.test(lead.postalCode.trim())
       ) {
         setError(t("errors.location"));
@@ -133,6 +134,18 @@ export function QuickQuote() {
 
             <p className="text-muted-foreground mx-auto mt-3 max-w-lg text-sm leading-7 sm:text-base">
               {t("description")}
+            </p>
+            <p className="text-muted-foreground mt-3 text-xs leading-5">
+              {t.rich("privacySummary", {
+                privacy: (chunks) => (
+                  <Link
+                    href="/privacy"
+                    className="underline underline-offset-4"
+                  >
+                    {chunks}
+                  </Link>
+                ),
+              })}
             </p>
           </div>
 
@@ -231,16 +244,16 @@ export function QuickQuote() {
                     <div className="grid gap-4 sm:grid-cols-2">
                       <div className="space-y-2">
                         <label
-                          htmlFor="quote-city"
+                          htmlFor="quick-quote-city"
                           className="text-sm font-medium"
                         >
                           {t("city")}
                         </label>
 
                         <Input
-                          id="quote-city"
+                          id="quick-quote-city"
                           value={lead.city}
-                          onChange={(e) => updateLead("city", e.target.value)}
+                          readOnly
                           placeholder={t("cityPlaceholder")}
                           autoComplete="address-level2"
                           maxLength={80}
@@ -250,14 +263,18 @@ export function QuickQuote() {
 
                       <div className="space-y-2">
                         <label
-                          htmlFor="quote-postal"
+                          htmlFor="quick-quote-postal"
                           className="text-sm font-medium"
                         >
                           {t("postalCode")}
                         </label>
 
                         <Input
-                          id="quote-postal"
+                          id="quick-quote-postal"
+                          aria-invalid={error === t("errors.location")}
+                          aria-describedby={
+                            error ? "quick-quote-error" : undefined
+                          }
                           value={lead.postalCode}
                           onChange={(e) =>
                             updateLead("postalCode", e.target.value)
@@ -284,14 +301,18 @@ export function QuickQuote() {
 
                     <div className="space-y-2">
                       <label
-                        htmlFor="quote-phone"
+                        htmlFor="quick-quote-phone"
                         className="text-sm font-medium"
                       >
                         {t("phone")}
                       </label>
 
                       <Input
-                        id="quote-phone"
+                        id="quick-quote-phone"
+                        aria-invalid={error === t("errors.phone")}
+                        aria-describedby={
+                          error ? "quick-quote-error" : undefined
+                        }
                         type="tel"
                         inputMode="tel"
                         autoComplete="tel"
@@ -303,7 +324,16 @@ export function QuickQuote() {
                       />
 
                       <p className="text-muted-foreground text-xs leading-5">
-                        {t("privacy")}
+                        {t.rich("privacy", {
+                          privacy: (chunks) => (
+                            <Link
+                              href="/privacy"
+                              className="underline underline-offset-4"
+                            >
+                              {chunks}
+                            </Link>
+                          ),
+                        })}
                       </p>
                     </div>
                   </div>
@@ -323,7 +353,11 @@ export function QuickQuote() {
 
                 {/* Error */}
                 {error && (
-                  <p role="alert" className="text-destructive mt-4 text-sm">
+                  <p
+                    id="quick-quote-error"
+                    role="alert"
+                    className="text-destructive mt-4 text-sm"
+                  >
                     {error}
                   </p>
                 )}

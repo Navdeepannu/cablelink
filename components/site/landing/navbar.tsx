@@ -179,9 +179,6 @@ export function Navbar() {
               <li>
                 <ServicesDropdown />
               </li>
-              <li>
-                <LocationsDropdown />
-              </li>
               {menuItems.map((item) => (
                 <li key={item.href}>
                   <Link

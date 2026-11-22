@@ -1,29 +1,50 @@
-import { StructuredData } from "@/components/site/structured-data";
+import { ServicePageStructuredData } from "@/components/site/service-structured-data";
+import { locale } from "next/root-params";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import { routing } from "@/app/i18n/routing";
+import { getTranslations } from "next-intl/server";
+import { siteServices, type ServiceNamespace } from "@/lib/site-services";
+import { ServiceResources } from "./service-planning-content";
 import { imageAsset } from "@/lib/image-assets";
 import { Link } from "@/app/i18n/navigation";
-import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { ArrowUpRight, Phone } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 type ServicePageTemplateProps = {
+  namespace: ServiceNamespace;
   title: string;
   description: string;
   image: string;
   children: ReactNode;
 };
 
-export function ServicePageTemplate({
+export async function ServicePageTemplate({
+  namespace,
   title,
   description,
   image,
   children,
 }: ServicePageTemplateProps) {
-  const t = useTranslations("ServicePages");
+  const t = await getTranslations("ServicePages");
+  const language = await locale();
+  if (!hasLocale(routing.locales, language)) notFound();
+  const service = siteServices.find(
+    (service) => service.namespace === namespace,
+  )!;
   return (
     <div className="bg-white text-neutral-950">
-      <StructuredData name={title} description={description} />
+      <ServicePageStructuredData
+        name={title}
+        description={description}
+        pathname={service.href}
+        language={language}
+        image={image}
+        homeLabel={t("home")}
+        servicesLabel={t("services")}
+      />
       {/* Hero */}
       <section className="relative isolate overflow-hidden">
         {/* Background image and fade */}
@@ -116,6 +137,7 @@ export function ServicePageTemplate({
       {/* Article content */}
       <article className="typeset typeset-service mx-auto max-w-180 px-5 pb-20 sm:px-8 md:pb-28">
         {children}
+        <ServiceResources namespace={namespace} />
       </article>
     </div>
   );

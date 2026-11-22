@@ -22,7 +22,7 @@ export function GET() {
   const text = [
     `# ${business.name}`,
     "",
-    "> Network cabling, fiber optics, security cameras, access control, network racks, and connected equipment installation. Based in Montréal, Québec; also serving Toronto and the Greater Toronto Area, including Mississauga and Brampton.",
+    "> Network cabling, fiber optics, security cameras, access control, network racks, and connected equipment installation. Serving Montréal, Québec exclusively.",
     "",
     "## Website",
     `- [English homepage](${url("/")})`,
@@ -49,7 +49,7 @@ export function GET() {
     `- [Accessibility](${url("/accessibility")})`,
     "",
     "## Language availability",
-    "Service and location pages are available in English and French. The migrated planning articles are currently available in English. Service areas describe coverage, not office addresses.",
+    "Service and location pages are available in English and French. Service areas describe coverage, not office addresses.",
     "",
   ].join("\n");
   return new Response(text, {

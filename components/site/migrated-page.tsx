@@ -61,12 +61,6 @@ export async function MigratedPage({ pathname }: { pathname: string }) {
           publishedTime={content.publishedTime}
           image={content.html.match(/<img[^>]*src="([^"]+)"/)?.[1]}
         />
-      ) : pathname === "/service-areas/brampton" ? (
-        <StructuredData
-          name={content.heading}
-          description={content.description}
-          areaServed="Brampton, Ontario"
-        />
       ) : (
         <StructuredData description={content.description} />
       )}

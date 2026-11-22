@@ -32,8 +32,7 @@ export function LanguageSwitcher({ mobile = false }: { mobile?: boolean }) {
       disabled={pending}
       onValueChange={(value) => {
         if ((value !== "en" && value !== "fr") || value === locale) return;
-        const equivalentPath =
-          value === "fr" && pathname.startsWith("/blog/") ? "/blog" : pathname;
+        const equivalentPath = pathname;
         const suffix =
           equivalentPath === pathname
             ? window.location.search + window.location.hash

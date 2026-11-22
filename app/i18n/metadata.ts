@@ -17,9 +17,7 @@ export async function pageMetadata(
     | "FiberOptic"
     | "AccessControl"
     | "DeviceInstallation"
-    | "Locations.montreal"
-    | "Locations.toronto"
-    | "Locations.mississauga",
+    | "Locations.montreal",
 ): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace });
   return metadataForPage(

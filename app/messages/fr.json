@@ -2,7 +2,6 @@
   "Hero": {
     "imageAlt": "Techniciens installant des caméras de sécurité et de l’équipement réseau",
     "montreal": "À votre service à Montréal",
-    "toronto": "Toronto (RGT)",
     "title": "Installation de câblage réseau, de fibre optique et de vidéosurveillance",
     "description": "Nouvelles connexions, installation de caméras ou réseau existant à améliorer. Des solutions concrètes pour les résidences, les bureaux et les espaces commerciaux.",
     "quote": "Obtenir une soumission gratuite",
@@ -56,39 +55,36 @@
   "ServiceAreas": {
     "montreal": "Montréal",
     "quebec": "Québec",
-    "primary": "Zone principale",
-    "toronto": "Toronto (RGT)",
-    "ontario": "Ontario",
-    "also": "Également à votre service",
+    "primary": "Notre zone de service",
     "montrealDescription": "Installation de câblage réseau, de fibre optique et de systèmes de sécurité pour les espaces résidentiels et commerciaux.",
-    "torontoDescription": "Installation professionnelle de câblage, de réseaux et de systèmes de sécurité à Toronto et dans la RGT.",
-    "regions": "Deux régions",
-    "regionsDescription": "Montréal et Toronto (RGT)",
+    "regions": "Montréal",
+    "regionsDescription": "Montréal, Québec uniquement",
     "residential": "Résidentiel",
     "residentialDescription": "Maisons et espaces de vie",
     "commercial": "Commercial",
     "commercialDescription": "Bureaux et entreprises",
     "connect": "Parlons-en",
     "connectDescription": "Discutons de votre installation",
-    "eyebrow": "ZONES DESSERVIES",
-    "title": "Deux régions, un partenaire fiable",
-    "description": "Nous desservons Montréal et Toronto (RGT) pour l’installation de câblage réseau, de fibre optique et de systèmes de sécurité. Indiquez-nous l’emplacement de votre projet pour en discuter.",
+    "eyebrow": "ZONE DESSERVIE",
+    "title": "Votre partenaire d’installation à Montréal",
+    "description": "Installation de câblage réseau, de fibre optique et de sécurité pour les résidences et les entreprises de Montréal, au Québec. Décrivez votre projet pour discuter des travaux et de nos disponibilités.",
     "quote": "Obtenir une soumission gratuite",
-    "mapAlt": "Carte illustrée de {name}"
+    "mapAlt": "Carte illustrée de {name}",
+    "learnMore": "Découvrir nos services à Montréal"
   },
   "Footer": {
     "services": "Services",
     "whyUs": "Pourquoi nous",
-    "serviceArea": "Zones desservies",
+    "serviceArea": "Montréal",
     "faqs": "FAQ",
     "contact": "Contact",
     "description": "Installation professionnelle de câblage réseau, de fibre optique, de vidéosurveillance et de systèmes de sécurité pour les propriétés résidentielles et commerciales.",
-    "based": "Établis à Montréal. Également à votre service à Toronto (RGT).",
+    "based": "Au service de Montréal, Québec exclusivement.",
     "navigation": "Navigation du pied de page",
     "links": "Liens rapides",
     "getInTouch": "Communiquez avec nous",
     "project": "Vous avez un projet en tête? Communiquez avec nous pour discuter de vos besoins.",
-    "serving": "À votre service à Montréal et à Toronto (RGT)",
+    "serving": "À votre service à Montréal, Québec",
     "copyright": "© {year} CableLink Solutions. Tous droits réservés.",
     "blog": "Guides",
     "projects": "Projets",
@@ -108,9 +104,6 @@
     "emailPlaceholder": "vous@exemple.com",
     "phone": "Numéro de téléphone (facultatif)",
     "location": "Emplacement du projet *",
-    "areaPlaceholder": "Choisir une région",
-    "toronto": "Toronto (RGT)",
-    "otherLocation": "Autre emplacement",
     "service": "Service souhaité *",
     "servicePlaceholder": "Choisir un service",
     "property": "Type de propriété",
@@ -123,8 +116,8 @@
     "description": "Besoin d’une installation de câblage, de réseau ou de sécurité? Appelez-nous directement ou donnez-nous quelques détails sur votre projet.",
     "call": "Appelez-nous directement",
     "emailUs": "Envoyez-nous un courriel",
-    "serving": "À votre service à Montréal et à Toronto (RGT)",
-    "consent": "En envoyant ce formulaire, vous acceptez que nous communiquions avec vous au sujet de votre demande.",
+    "serving": "Services offerts à Montréal, Québec uniquement.",
+    "consent": "En envoyant cette demande, vous acceptez que nous communiquions avec vous à ce sujet. Consultez notre <privacy>Politique de confidentialité</privacy>.",
     "serviceOptions": {
       "0": "Câblage structuré",
       "1": "Vidéosurveillance et caméras de sécurité",
@@ -145,12 +138,13 @@
     "success": "Votre demande a bien été envoyée. Nous communiquerons avec vous sous peu.",
     "error": "Une erreur s’est produite. Veuillez nous appeler ou nous écrire directement.",
     "invalidEmail": "Veuillez saisir une adresse courriel valide.",
-    "rateLimited": "Veuillez patienter quelques minutes avant d’envoyer une autre demande, ou appelez-nous directement."
+    "rateLimited": "Veuillez patienter quelques minutes avant d’envoyer une autre demande, ou appelez-nous directement.",
+    "privacySummary": "Utilisation de vos renseignements : <privacy>Politique de confidentialité</privacy>."
   },
   "Navigation": {
     "services": "Services",
     "whyUs": "Pourquoi nous",
-    "serviceArea": "Zones desservies",
+    "serviceArea": "Montréal",
     "faqs": "FAQ",
     "contact": "Contact",
     "callNow": "Appelez-nous",
@@ -161,15 +155,12 @@
     "openMenu": "Ouvrir le menu de navigation",
     "mobile": "Navigation mobile",
     "skipToContent": "Aller au contenu principal",
-    "locations": "Villes desservies",
-    "locationMontreal": "Montréal",
-    "locationToronto": "Toronto",
-    "locationMississauga": "Mississauga",
-    "locationBrampton": "Brampton"
+    "locations": "Montréal",
+    "locationMontreal": "Montréal"
   },
   "Home": {
     "metaTitle": "Câblage réseau et sécurité à Montréal | CableLink Solutions",
-    "metaDescription": "Installation de câblage réseau, de fibre optique et de systèmes de sécurité à Montréal, au Québec. Également à votre service à Toronto et dans la RGT."
+    "metaDescription": "Installation de câblage réseau, de fibre optique, de vidéosurveillance et de contrôle d’accès pour les propriétés résidentielles et commerciales à Montréal."
   },
   "ServicePages": {
     "breadcrumb": "Fil d’Ariane",
@@ -180,12 +171,17 @@
     "quote": "Demander une soumission",
     "included": "Ce qui est inclus",
     "installations": "Installations résidentielles et commerciales",
-    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal ou à Toronto (RGT).",
-    "faq": "Foire aux questions"
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
+    "faq": "Foire aux questions",
+    "relatedTitle": "Services d’installation connexes",
+    "guideHeading": "Planifier votre projet",
+    "coverageLink": "Services d’installation à Montréal",
+    "nextTitle": "Discuter de votre installation",
+    "nextDescription": "Décrivez l’équipement, les lieux et les travaux souhaités. CableLink pourra discuter d’une évaluation adaptée à votre projet à Montréal."
   },
   "StructuredCabling": {
-    "title": "Câblage structuré",
-    "description": "Câblage professionnel Cat5e, Cat6 et Cat6A pour des connexions voix, données et réseau fiables. Au service des propriétés résidentielles et commerciales à Montréal et à Toronto (RGT).",
+    "title": "Câblage structuré à Montréal",
+    "description": "Câblage professionnel Cat5e, Cat6 et Cat6A pour des connexions voix, données et réseau fiables. Au service des propriétés résidentielles et commerciales à Montréal.",
     "reliableTitle": "Un câblage réseau fiable pour vos espaces",
     "reliableIntro": "Un réseau fiable commence par un câblage bien installé. Chez CableLink Solutions, nous réalisons des installations de câblage structuré pour garder les résidences et les entreprises connectées.",
     "reliableDescription": "Que vous aménagiez un nouveau bureau, modernisiez un réseau existant ou planifiiez un projet résidentiel, nous vous aidons à organiser votre infrastructure de câblage pour une connectivité fiable au quotidien.",
@@ -200,21 +196,34 @@
     "testing": "Étiquetage et essais des câbles",
     "testingDetail": "selon les exigences de votre projet.",
     "installationTitle": "Installations résidentielles et commerciales",
-    "installationIntro": "Nous réalisons des projets de câblage structuré pour les maisons, les bureaux, les commerces et les autres propriétés commerciales à Montréal et dans la région du Grand Toronto.",
-    "installationDescription": "De quelques prises réseau à une installation de câblage plus étendue, les travaux sont planifiés selon l’aménagement de votre propriété et vos besoins en connectivité.",
+    "installationIntro": "Nous réalisons des projets de câblage structuré pour les maisons, les bureaux, les commerces et les autres propriétés commerciales à Montréal.",
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
     "faqTitle": "Foire aux questions",
     "catQuestion": "Devrais-je choisir le Cat6 ou le Cat6A?",
     "catAnswer": "Le Cat6 est un choix pratique pour de nombreux réseaux résidentiels et de bureau. Le Cat6A prend en charge l’Ethernet 10 gigabits sur des canaux allant jusqu’à 100 mètres lorsqu’il est installé conformément aux spécifications applicables. Le choix dépend des exigences de votre réseau, de la longueur des parcours de câbles et de votre budget.",
     "upgradeQuestion": "Pouvez-vous moderniser un câblage réseau existant?",
     "upgradeAnswer": "Oui. Nous pouvons examiner votre câblage existant et discuter des améliorations possibles, de l’ajout de prises réseau ou de l’organisation des câbles selon vos besoins.",
-    "metaTitle": "Câblage structuré à Montréal et dans la RGT | CableLink Solutions",
-    "metaDescription": "Installation professionnelle de câblage structuré Cat5e, Cat6 et Cat6A pour les résidences et entreprises à Montréal et à Toronto (RGT). Câblage réseau, terminaison et essais."
+    "metaTitle": "Câblage Cat5e, Cat6 et Cat6A à Montréal | CableLink",
+    "metaDescription": "Planifiez votre câblage réseau Cat5e, Cat6 ou Cat6A à Montréal : prises de données, panneaux de brassage et liaisons pour résidences et commerces.",
+    "planningTitle": "Planifier les passages selon votre utilisation des lieux",
+    "planningIntro": "Commencez par les appareils et les pièces qui nécessitent une connexion filaire. Les postes de travail, points d’accès et caméras peuvent demander des prises, des passages et des raccordements différents. Un plan et un nombre approximatif de prises aident à définir les travaux avant de choisir les câbles.",
+    "planningDetail": "Les murs existants, l’accès aux plafonds et l’emplacement de l’équipement réseau influencent les possibilités. Précisez l’identification, les terminaisons et les vérifications attendues dans la soumission. Une baie bien rangée ne prouve pas la performance des câbles dissimulés.",
+    "preparationTitle": "Préparer une demande de soumission de câblage",
+    "preparation": {
+      "0": "Pièces et nombre approximatif de prises réseau souhaitées.",
+      "1": "Catégories de câbles, panneaux de brassage et équipement existants, si connus.",
+      "2": "Plafonds, conduits accessibles et surfaces finies le long des passages possibles.",
+      "3": "Problèmes de connexion actuels et appareils à ajouter."
+    },
+    "question3": "Qu’est-ce qui détermine la portée d’une installation?",
+    "answer3": "Le nombre de prises, les passages, les accès, les points de terminaison et les vérifications convenues influencent les travaux. Fournissez ces précisions pour une évaluation adaptée, sans présumer d’un prix ou d’une durée fixes.",
+    "guideTitle": "Guide de planification du câblage structuré"
   },
   "NetworkSetup": {
-    "title": "Installation de bâtis réseau",
-    "description": "Armoires réseau, commutateurs, panneaux de raccordement et câblage bien organisés pour les résidences et les entreprises à Montréal et à Toronto (RGT).",
-    "metaTitle": "Installation de bâtis réseau | CableLink Solutions",
-    "metaDescription": "Armoires réseau, commutateurs, panneaux de raccordement et câblage bien organisés pour les résidences et les entreprises à Montréal et à Toronto (RGT).",
+    "title": "Installation de bâtis réseau à Montréal",
+    "description": "Armoires réseau, commutateurs, panneaux de raccordement et câblage bien organisés pour les résidences et les entreprises à Montréal.",
+    "metaTitle": "Installation de bâtis réseau à Montréal | CableLink",
+    "metaDescription": "Installation de bâtis et d’armoires réseau à Montréal : commutateurs, panneaux de brassage, organisation des câbles et accès à l’équipement.",
     "heading": "Un réseau plus facile à gérer",
     "intro": "Un bâti réseau bien organisé facilite l’accès à votre équipement et à vos connexions. CableLink Solutions installe et organise les armoires, les commutateurs, les panneaux de raccordement et le câblage selon vos espaces et les exigences de votre réseau.",
     "included": {
@@ -226,13 +235,28 @@
     "question1": "Pouvez-vous réorganiser un bâti réseau existant?",
     "answer1": "Oui. Nous pouvons examiner votre équipement et votre câblage, puis discuter des améliorations à l’organisation et à l’étiquetage. Toute interruption de service nécessaire est discutée avant les travaux.",
     "question2": "Ai-je besoin d’un bâti mural ou d’un bâti au sol?",
-    "answer2": "Le choix dépend de votre équipement, de l’espace disponible, des conditions de fixation et de vos plans d’expansion. Nous vous aidons à déterminer une configuration adaptée à votre projet."
+    "answer2": "Le choix dépend de votre équipement, de l’espace disponible, des conditions de fixation et de vos plans d’expansion. Nous vous aidons à déterminer une configuration adaptée à votre projet.",
+    "planningTitle": "Prévoir une baie ou une armoire réseau accessible",
+    "planningIntro": "Commencez par l’équipement à loger : commutateurs, panneaux de brassage, gestion des câbles et appareils existants. La profondeur de l’armoire, les dimensions des appareils et les entrées de câbles comptent autant que le nombre d’unités disponibles.",
+    "planningDetail": "Examinez le support mural ou l’espace au sol, l’alimentation, la ventilation et l’accès pour l’entretien. Pour réorganiser une installation existante, identifiez les connexions actives et discutez des interruptions avant de déplacer les câbles. L’aménagement doit correspondre aux lieux et à l’équipement.",
+    "preparationTitle": "Préparer une soumission pour un bâti réseau",
+    "preparation": {
+      "0": "Modèles et dimensions des appareils, et espace approximatif nécessaire.",
+      "1": "Photos de l’armoire, des panneaux de brassage et des entrées de câbles.",
+      "2": "Espace mural ou au sol, alimentation et ventilation disponibles.",
+      "3": "Contraintes d’accès et périodes où les interruptions sont à éviter."
+    },
+    "question3": "L’installation comprend-elle toute la configuration du réseau?",
+    "answer3": "La soumission devrait préciser la fixation, le câblage, les raccordements et les vérifications inclus. Les réglages du routeur, la gestion des comptes et la configuration logicielle dépendent de l’équipement et de la portée convenue; discutez-en au besoin.",
+    "guideTitle": "Guide de planification d’un réseau filaire et Wi-Fi",
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
+    "installationTitle": "Bâtis réseau pour résidences et entreprises"
   },
   "CctvInstallation": {
-    "title": "Installation de caméras de sécurité et de vidéosurveillance",
-    "description": "Installation de caméras de sécurité intérieures et extérieures, câblage et raccordements pour les propriétés à Montréal et à Toronto (RGT).",
-    "metaTitle": "Installation de caméras de sécurité et de vidéosurveillance | CableLink Solutions",
-    "metaDescription": "Installation de caméras de sécurité intérieures et extérieures, câblage et raccordements pour les propriétés à Montréal et à Toronto (RGT).",
+    "title": "Installation de caméras de surveillance à Montréal",
+    "description": "Installation de caméras de sécurité intérieures et extérieures, câblage et raccordements pour les propriétés à Montréal.",
+    "metaTitle": "Caméras de surveillance à Montréal | CableLink",
+    "metaDescription": "Installation de caméras intérieures et extérieures à Montréal : emplacement, câblage, raccordement à l’enregistreur et évaluation de systèmes existants.",
     "heading": "Gardez un œil sur les espaces importants",
     "intro": "CableLink Solutions installe des caméras de sécurité pour vous aider à surveiller les entrées, les stationnements et les autres zones importantes. L’emplacement des caméras et le parcours des câbles sont planifiés selon votre propriété et vos besoins de surveillance.",
     "included": {
@@ -244,13 +268,28 @@
     "question1": "Les caméras peuvent-elles être installées à l’extérieur?",
     "answer1": "Oui, avec de l’équipement adapté aux conditions du lieu d’installation. Nous discutons de l’emplacement des caméras, des surfaces de fixation et du parcours des câbles avant les travaux.",
     "question2": "Pouvez-vous utiliser des caméras existantes?",
-    "answer2": "Nous pouvons examiner vos caméras, votre enregistreur et votre réseau pour évaluer leur compatibilité et discuter des options d’installation ou de modernisation."
+    "answer2": "Nous pouvons examiner vos caméras, votre enregistreur et votre réseau pour évaluer leur compatibilité et discuter des options d’installation ou de modernisation.",
+    "planningTitle": "Planifier les vues, l’enregistrement et les passages",
+    "planningIntro": "Définissez les entrées, stationnements ou zones intérieures à observer avant de choisir les emplacements. La hauteur, l’éclairage, les obstacles et l’accès pour l’entretien influencent la vue. À l’extérieur, l’équipement doit aussi convenir aux conditions d’installation.",
+    "planningDetail": "Examinez les caméras, modèles d’enregistreurs, alimentations et connexions réseau avant d’agrandir un système. Précisez les besoins d’enregistrement et de consultation ainsi que le contrôle des comptes d’accès à distance. L’exploitant doit aussi examiner les exigences de vie privée et éviter de filmer inutilement les espaces privés ou voisins.",
+    "preparationTitle": "Préparer une soumission pour des caméras",
+    "preparation": {
+      "0": "Zones à observer et détails recherchés dans chaque vue.",
+      "1": "Modèles de caméras et d’enregistreur existants, s’il y a lieu.",
+      "2": "Points de fixation possibles et passages de câbles accessibles.",
+      "3": "Besoins d’enregistrement, de consultation sur place et d’accès à distance."
+    },
+    "question3": "Une soumission garantit-elle une durée d’enregistrement?",
+    "answer3": "La durée dépend des caméras, du stockage, de la fréquence d’images et des réglages. Précisez la conservation souhaitée pour examiner la compatibilité et la capacité nécessaires; la résolution seule ne permet pas de promettre une durée.",
+    "guideTitle": "Guide de planification des caméras de surveillance",
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
+    "installationTitle": "Caméras pour résidences et commerces"
   },
   "FiberOptic": {
-    "title": "Installation de fibre optique",
-    "description": "Câblage à fibre optique, terminaisons, panneaux de raccordement et connexions pour les réseaux commerciaux à Montréal et à Toronto (RGT).",
-    "metaTitle": "Installation de fibre optique | CableLink Solutions",
-    "metaDescription": "Câblage à fibre optique, terminaisons, panneaux de raccordement et connexions pour les réseaux commerciaux à Montréal et à Toronto (RGT).",
+    "title": "Installation de fibre optique à Montréal",
+    "description": "Câblage à fibre optique, terminaisons, panneaux de raccordement et connexions pour les réseaux commerciaux à Montréal.",
+    "metaTitle": "Installation de fibre optique à Montréal | CableLink",
+    "metaDescription": "Câblage de fibre optique commercial à Montréal : passages, terminaisons, panneaux de raccordement et connexions compatibles pour votre réseau.",
     "heading": "Reliez votre infrastructure réseau",
     "intro": "Les connexions à fibre optique permettent des communications à haute vitesse entre les équipements réseau. CableLink Solutions relie les immeubles et installations commerciaux avec un câblage planifié selon les distances, l’équipement et les exigences de chaque projet.",
     "included": {
@@ -262,13 +301,28 @@
     "question1": "Quel type de fibre convient à mon projet?",
     "answer1": "Le choix entre la fibre monomode et multimode dépend de la distance de connexion, de l’équipement réseau et des exigences de performance. Nous discutons de ces éléments avant de planifier l’installation.",
     "question2": "La fibre peut-elle relier différentes zones d’un immeuble?",
-    "answer2": "Oui. La fibre peut relier des équipements réseau dans un immeuble ou une installation, sous réserve de parcours adaptés et d’un équipement compatible. Nous examinons d’abord les lieux et les exigences du projet."
+    "answer2": "Oui. La fibre peut relier des équipements réseau dans un immeuble ou une installation, sous réserve de parcours adaptés et d’un équipement compatible. Nous examinons d’abord les lieux et les exigences du projet.",
+    "planningTitle": "Définir la liaison avant de choisir la fibre",
+    "planningIntro": "Identifiez les appareils et les points à relier, la distance approximative et les passages disponibles. La fibre peut convenir à une dorsale ou aux liaisons entre locaux réseau, tandis que le cuivre peut rester adapté aux appareils individuels. Les lieux et l’équipement déterminent la solution.",
+    "planningDetail": "La fibre monomode ou multimode, les connecteurs et les modules optiques doivent être compatibles. Précisez la protection, les accès, l’étiquetage et les vérifications attendues à la remise. La soumission devrait décrire les travaux et résultats d’essais convenus, sans laisser entendre que toute installation comprend la même certification.",
+    "preparationTitle": "Préparer une soumission de fibre optique",
+    "preparation": {
+      "0": "Emplacement des deux extrémités et distance approximative.",
+      "1": "Détails des commutateurs, modules optiques et connecteurs, si connus.",
+      "2": "Conduits, accès aux plafonds et traversées du bâtiment.",
+      "3": "Connexions nécessaires, expansion prévue et documents de remise souhaités."
+    },
+    "question3": "La fibre fonctionne-t-elle avec tous les commutateurs?",
+    "answer3": "Pas nécessairement. Les ports, modules optiques, types de fibre et connecteurs doivent être compatibles. Fournissez les modèles d’équipement avant de planifier les travaux pour examiner les raccordements nécessaires.",
+    "guideTitle": "Guide de planification de la fibre optique",
+    "installationDescription": "Les projets commerciaux de fibre sont évalués selon le bâtiment, les passages disponibles et l’équipement aux deux extrémités. Communiquez avec CableLink pour discuter d’une installation à Montréal.",
+    "installationTitle": "Liaisons de fibre optique commerciales"
   },
   "AccessControl": {
-    "title": "Systèmes de contrôle d’accès",
-    "description": "Installation et câblage de systèmes de contrôle d’accès, de lecteurs de cartes et d’équipement d’entrée électronique à Montréal et à Toronto (RGT).",
-    "metaTitle": "Systèmes de contrôle d’accès | CableLink Solutions",
-    "metaDescription": "Installation et câblage de systèmes de contrôle d’accès, de lecteurs de cartes et d’équipement d’entrée électronique à Montréal et à Toronto (RGT).",
+    "title": "Installation de contrôle d’accès à Montréal",
+    "description": "Installation et câblage de systèmes de contrôle d’accès, de lecteurs de cartes et d’équipement d’entrée électronique à Montréal.",
+    "metaTitle": "Contrôle d’accès à Montréal | CableLink",
+    "metaDescription": "Installation de contrôle d’accès et câblage basse tension à Montréal : lecteurs de cartes, équipement d’entrée électronique et raccordements.",
     "heading": "Gérez l’accès à vos espaces",
     "intro": "CableLink Solutions installe et câble les équipements de contrôle d’accès pour les entrées d’immeubles, les bureaux et les zones à accès restreint. Nous planifions l’installation selon vos portes, votre équipement et vos besoins de contrôle d’accès.",
     "included": {
@@ -280,13 +334,28 @@
     "question1": "Pouvez-vous installer des lecteurs de cartes sur des portes existantes?",
     "answer1": "Nous pouvons examiner les portes, la quincaillerie existante et le parcours des câbles pour discuter de l’équipement compatible et des exigences d’installation.",
     "question2": "Pouvez-vous agrandir un système de contrôle d’accès existant?",
-    "answer2": "Nous pouvons examiner votre système actuel pour déterminer si l’équipement existant peut prendre en charge des portes ou des lecteurs supplémentaires."
+    "answer2": "Nous pouvons examiner votre système actuel pour déterminer si l’équipement existant peut prendre en charge des portes ou des lecteurs supplémentaires.",
+    "planningTitle": "Planifier selon les portes et le système existant",
+    "planningIntro": "Commencez par les portes et zones dont l’entrée doit être contrôlée. La quincaillerie, l’emplacement des lecteurs, la capacité du contrôleur et les passages de câbles influencent les travaux. Ajouter un lecteur ne signifie pas automatiquement que le système peut desservir une porte supplémentaire.",
+    "planningDetail": "Précisez le fournisseur de l’équipement et la personne qui gérera les utilisateurs, identifiants et logiciels après l’installation. Définissez la fixation, le câblage et les vérifications dans la soumission. Les modifications aux portes et les exigences touchant l’évacuation ou la sécurité du bâtiment doivent être examinées avec les parties concernées avant de convenir des travaux.",
+    "preparationTitle": "Préparer une soumission de contrôle d’accès",
+    "preparation": {
+      "0": "Portes et zones dont l’entrée doit être contrôlée.",
+      "1": "Détails des lecteurs, contrôleurs et quincailleries existants.",
+      "2": "Passages de câbles et raccordements d’alimentation possibles.",
+      "3": "Fournisseur de l’équipement et responsable des identifiants ou logiciels."
+    },
+    "question3": "L’installation d’un lecteur comprend-elle la gestion continue des accès?",
+    "answer3": "La gestion des utilisateurs, des identifiants et le soutien logiciel doivent être discutés séparément. La soumission approuvée définit les travaux et toute configuration ou remise incluse.",
+    "guideTitle": "Guide de planification du câblage basse tension",
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
+    "installationTitle": "Contrôle d’accès aux immeubles et bureaux"
   },
   "DeviceInstallation": {
-    "title": "Installation d’équipement technologique commercial",
-    "description": "Installation et configuration de bornes de commande libre-service, de terminaux numériques et d’équipement connecté à Montréal et à Toronto (RGT).",
-    "metaTitle": "Installation d’équipement technologique commercial | CableLink Solutions",
-    "metaDescription": "Installation et configuration de bornes de commande libre-service, de terminaux numériques et d’équipement connecté à Montréal et à Toronto (RGT).",
+    "title": "Installation d’équipement commercial à Montréal",
+    "description": "Installation et configuration de bornes de commande libre-service, de terminaux numériques et d’équipement connecté à Montréal.",
+    "metaTitle": "Équipement commercial à Montréal | CableLink",
+    "metaDescription": "Installation de bornes, terminaux numériques et appareils connectés à Montréal : fixation, câblage réseau et raccordements adaptés à votre commerce.",
     "heading": "Connectez votre équipement commercial",
     "intro": "CableLink Solutions installe des bornes de commande libre-service, des terminaux numériques et de l’équipement commercial connecté. Nous assurons la fixation, le câblage et les raccordements pour des installations fonctionnelles adaptées à vos locaux.",
     "included": {
@@ -298,7 +367,22 @@
     "question1": "Quels types d’équipement installez-vous?",
     "answer1": "Nous installons des bornes de commande libre-service, des terminaux numériques et des appareils commerciaux connectés. Transmettez-nous les détails de l’équipement pour confirmer la portée des travaux et la compatibilité.",
     "question2": "Pouvez-vous installer de l’équipement dans une entreprise en activité?",
-    "answer2": "Nous discutons avec vous de l’accès aux locaux, de l’emplacement de l’équipement et des interruptions prévues avant de planifier l’installation selon les besoins de votre entreprise."
+    "answer2": "Nous discutons avec vous de l’accès aux locaux, de l’emplacement de l’équipement et des interruptions prévues avant de planifier l’installation selon les besoins de votre entreprise.",
+    "planningTitle": "Coordonner l’appareil, la fixation et la connexion",
+    "planningIntro": "Fournissez le modèle et les exigences d’installation de la borne, du terminal ou de l’appareil connecté. Les dimensions, instructions de fixation, entrées de câbles et connexions réseau disponibles aident à planifier l’installation avant la réception de l’appareil.",
+    "planningDetail": "Confirmez qui fournit l’équipement, l’alimentation et l’activation des logiciels ou services de paiement. Ces tâches peuvent relever de fournisseurs différents. Dans un commerce en activité, discutez des accès, de l’emplacement et des interruptions possibles pour adapter les travaux convenus aux lieux.",
+    "preparationTitle": "Préparer une soumission d’équipement commercial",
+    "preparation": {
+      "0": "Modèles, dimensions et instructions d’installation du fabricant.",
+      "1": "Emplacements prévus, supports et accès pour la clientèle ou le personnel.",
+      "2": "Prises réseau, passages de câbles et alimentation disponibles.",
+      "3": "Fournisseur, responsabilités logicielles et heures d’accès au commerce."
+    },
+    "question3": "L’installation comprend-elle l’activation des logiciels de paiement?",
+    "answer3": "Non. La fixation et le raccordement ne comprennent pas automatiquement l’activation du fournisseur de paiement, les licences ou la gestion des comptes. Précisez les exigences de l’appareil pour définir les responsabilités dans la soumission.",
+    "guideTitle": "Guide de planification réseau pour petites entreprises",
+    "installationDescription": "Nous planifions chaque installation selon votre propriété, votre équipement et vos besoins de connectivité. Communiquez avec nous pour discuter de votre projet à Montréal.",
+    "installationTitle": "Installation d’équipement commercial"
   },
   "FAQs": {
     "eyebrow": "FAQ",
@@ -325,8 +409,8 @@
       "answer": "Appelez le +1 (905) 965-4088, écrivez à info@cablelinksolutions.ca ou remplissez le formulaire de soumission ci-dessus. Nous discuterons de vos besoins et déterminerons si des renseignements supplémentaires ou une visite des lieux sont nécessaires avant de confirmer la portée des travaux et le prix."
     },
     "areas": {
-      "question": "Quelles régions desservez-vous?",
-      "answer": "Nous desservons Montréal et Toronto (RGT). Précisez l’emplacement de votre projet lorsque vous communiquez avec nous pour discuter de nos disponibilités et des détails de l’installation."
+      "question": "Où offrez-vous vos services d’installation?",
+      "answer": "Nous desservons exclusivement Montréal, au Québec. Précisez l’adresse du projet et vos besoins d’installation pour discuter des travaux et de nos disponibilités."
     }
   },
   "NotFound": {
@@ -335,7 +419,7 @@
     "home": "Retour à l’accueil"
   },
   "Locations": {
-    "eyebrow": "VILLES DESSERVIES",
+    "eyebrow": "SERVICES À MONTRÉAL",
     "home": "Accueil",
     "servicesTitle": "Des services d’installation pour votre propriété",
     "servicesDescription": "Découvrez nos services, puis précisez les systèmes et les espaces concernés par votre projet.",
@@ -347,12 +431,10 @@
     "quoteDescription": "Précisez l’adresse du projet, les services souhaités et les plans ou équipements existants. Nous pourrons discuter des exigences d’installation et des prochaines étapes.",
     "quote": "Demander une soumission",
     "call": "Appeler CableLink",
-    "otherLocations": "Autres villes desservies",
-    "coverage": "Nous desservons Montréal et Toronto (RGT), y compris Mississauga.",
     "viewService": "Découvrir ce service",
     "montreal": {
       "city": "Montréal",
-      "region": "Québec · Région principale",
+      "region": "Montréal, Québec · Notre zone de service",
       "metaTitle": "Installation de câblage réseau à Montréal | CableLink Solutions",
       "metaDescription": "CableLink Solutions dessert les résidences et commerces de Montréal : câblage réseau, fibre optique, vidéosurveillance, contrôle d’accès et équipement réseau.",
       "title": "Installation de câblage réseau et de sécurité à Montréal",
@@ -382,79 +464,12 @@
           "answer": "Nous pouvons examiner le câblage existant et discuter des ajouts, des modifications ou d’un remplacement selon les besoins. L’accès, l’état des câbles et les exigences de l’équipement influencent ce qui peut être réutilisé."
         }
       ]
-    },
-    "toronto": {
-      "city": "Toronto",
-      "region": "Ontario · Toronto et la RGT",
-      "metaTitle": "Câblage réseau et vidéosurveillance à Toronto | CableLink Solutions",
-      "metaDescription": "Câblage réseau, vidéosurveillance, fibre optique, contrôle d’accès et bâtis réseau pour les propriétés de Toronto. Discutez de votre projet avec CableLink.",
-      "title": "Installation de câblage réseau et de vidéosurveillance à Toronto",
-      "intro": "CableLink Solutions dessert Toronto dans le cadre de sa couverture de la région du Grand Toronto. Nous installons le câblage réseau, les connexions de fibre optique, les caméras de sécurité, le contrôle d’accès et l’équipement réseau pour les résidences et les entreprises.",
-      "context": "Un projet à Toronto peut concerner un nouveau bureau, les connexions d’un commerce ou l’amélioration d’un réseau résidentiel. Précisez l’emplacement des appareils et les connexions existantes pour définir les parcours de câbles, les travaux de fixation et l’organisation de l’équipement nécessaires.",
-      "planning": [
-        {
-          "title": "Préparer un déménagement ou un aménagement de bureau",
-          "text": "Repérez les postes de travail, les salles de réunion, les points d’accès sans fil et l’emplacement de l’armoire réseau avant le câblage. Les plans et une liste d’équipement facilitent la discussion sur les prises et les connexions nécessaires à votre équipe."
-        },
-        {
-          "title": "Coordonner l’accès dans un immeuble partagé",
-          "text": "Si le projet se trouve dans un immeuble partagé, confirmez avec le gestionnaire l’accès aux locaux techniques, les zones de travail autorisées et les heures d’installation. Transmettez ces exigences lors de votre demande de soumission."
-        },
-        {
-          "title": "Raccorder les caméras et l’équipement commercial",
-          "text": "Pour les entrées, les espaces de vente ou les terminaux connectés, pensez à la position des appareils et à leur raccordement au réseau. Nous discutons de la fixation, du câblage et de la compatibilité avec l’équipement prévu."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "CableLink Solutions dessert-elle les entreprises de Toronto?",
-          "answer": "Oui. Toronto fait partie de notre zone de service. Nous réalisons des installations commerciales et résidentielles; indiquez l’adresse et les détails du projet pour discuter de la portée, de l’accès et du calendrier."
-        },
-        {
-          "question": "Peut-on planifier le câblage dans un bureau occupé à Toronto?",
-          "answer": "Précisez vos heures d’activité et les systèmes qui doivent rester disponibles. Nous discutons des accès et de toute interruption nécessaire avant de convenir des modalités d’installation."
-        }
-      ]
-    },
-    "mississauga": {
-      "city": "Mississauga",
-      "region": "Ontario · Région du Grand Toronto",
-      "metaTitle": "Installation réseau et sécurité à Mississauga | CableLink Solutions",
-      "metaDescription": "CableLink Solutions dessert Mississauga : câblage structuré, bâtis réseau, vidéosurveillance, fibre optique et contrôle d’accès pour les résidences et commerces.",
-      "title": "Installation de réseaux et de sécurité à Mississauga",
-      "intro": "Mississauga fait partie de la zone de service de CableLink Solutions dans la région du Grand Toronto. Nous accompagnons les clients résidentiels et commerciaux pour le câblage structuré, les bâtis réseau, la fibre optique, les caméras et le contrôle d’accès.",
-      "context": "Qu’il s’agisse d’un bureau à domicile, d’un commerce ou d’une propriété commerciale plus grande, un plan clair des appareils et des connexions facilite la définition des travaux. Précisez les espaces à desservir et l’équipement réseau ou de sécurité existant lorsque vous nous contactez.",
-      "planning": [
-        {
-          "title": "Relier les différentes zones d’une propriété",
-          "text": "Dressez la liste des pièces, des espaces de travail ou des sections qui ont besoin d’un accès réseau. La distance, le parcours et les exigences de l’équipement aident à déterminer si le câblage cuivre ou une connexion de fibre convient au projet."
-        },
-        {
-          "title": "Organiser l’armoire réseau",
-          "text": "Lors d’un ajout de connexions ou d’un remplacement d’équipement, vérifiez l’espace disponible pour les commutateurs, les panneaux de raccordement et la gestion des câbles. Nous pouvons discuter de l’installation et de l’étiquetage pour faciliter le repérage des connexions."
-        },
-        {
-          "title": "Prévoir les entrées et les appareils connectés",
-          "text": "Pour les caméras, le contrôle d’accès ou les terminaux commerciaux, repérez les points de fixation et le raccordement aux systèmes existants. Indiquez le modèle de l’équipement et les contraintes du site dans votre demande."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "Mississauga fait-elle partie de votre zone de service dans la RGT?",
-          "answer": "Oui. Nous desservons Mississauga dans le cadre de notre couverture de la région du Grand Toronto. Indiquez l’adresse du projet et les travaux souhaités pour discuter des exigences et des disponibilités."
-        },
-        {
-          "question": "Un projet à Mississauga peut-il inclure le câblage et la sécurité?",
-          "answer": "Oui. Précisez les systèmes concernés pour discuter ensemble des connexions réseau, de la fixation et du câblage. La portée finale dépend de la propriété et des exigences de l’équipement."
-        }
-      ]
-    },
-    "cityLinks": "Découvrez les villes desservies"
+    }
   },
   "QuickQuote": {
     "eyebrow": "DEMANDE RAPIDE DE SOUMISSION",
     "title": "Parlez-nous de votre projet",
-    "description": "Précisez le service souhaité, l’emplacement du projet et votre numéro de téléphone pour que CableLink Solutions puisse communiquer avec vous.",
+    "description": "Précisez le service souhaité, le code postal du projet à Montréal et votre numéro de téléphone pour que CableLink Solutions puisse communiquer avec vous.",
     "progress": "Question {current} sur 3",
     "questions": {
       "service": "Que souhaitez-vous faire installer?",
@@ -468,11 +483,11 @@
       "network": "Configuration et équipement réseau",
       "other": "Autre / Je ne sais pas encore"
     },
-    "city": "Ville du projet",
-    "cityPlaceholder": "Ex. : Montréal, Toronto, Mississauga",
+    "city": "Ville — Montréal uniquement",
+    "cityPlaceholder": "Montréal",
     "postalCode": "Code postal du projet",
     "phone": "Numéro de téléphone",
-    "privacy": "En envoyant cette demande, vous acceptez que CableLink Solutions communique avec vous à ce sujet.",
+    "privacy": "En envoyant cette demande, vous acceptez que CableLink Solutions communique avec vous à ce sujet. Consultez notre <privacy>Politique de confidentialité</privacy>.",
     "back": "Retour",
     "continue": "Continuer",
     "submit": "Envoyer la demande",
@@ -484,12 +499,19 @@
     },
     "errors": {
       "service": "Sélectionnez un service ou choisissez « Autre / Je ne sais pas encore ».",
-      "location": "Indiquez la ville du projet et un code postal canadien valide.",
+      "location": "Ce formulaire est réservé aux projets à Montréal. Indiquez un code postal canadien valide pour le projet.",
       "phone": "Indiquez un numéro de téléphone de 10 à 15 chiffres, avec l’indicatif du pays au besoin.",
       "submit": "Votre demande n’a pas été envoyée. Réessayez ou appelez CableLink Solutions au +1 (905) 965-4088."
-    }
+    },
+    "privacySummary": "Utilisation de vos renseignements : <privacy>Politique de confidentialité</privacy>."
   },
   "SEO": {
-    "imageAlt": "CableLink Solutions — installation de câblage réseau, de fibre optique et de sécurité à Montréal, Toronto et Mississauga"
+    "imageAlt": "CableLink Solutions — installation de câblage réseau, de fibre optique et de sécurité à Montréal, Québec"
+  },
+  "Legal": {
+    "breadcrumb": "Fil d’Ariane",
+    "home": "Accueil",
+    "contact": "Questions et demandes",
+    "approvedDate": "Version approuvée : {date}"
   }
 }

@@ -1,10 +1,7 @@
-import {
-  MigratedPage,
-  migratedMetadata,
-} from "@/components/site/migrated-page";
+import { PolicyPage, policyMetadata } from "@/components/site/policy-page";
 export function generateMetadata() {
-  return migratedMetadata("/terms");
+  return policyMetadata("terms");
 }
 export default function Page() {
-  return <MigratedPage pathname="/terms" />;
+  return <PolicyPage kind="terms" />;
 }
